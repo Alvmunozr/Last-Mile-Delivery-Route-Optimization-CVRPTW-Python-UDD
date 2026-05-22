@@ -1,0 +1,51 @@
+rut,nombre_cliente,direccion,fecha_pedido,numero_orden,monto_pedido,fecha_despacho
+23.030.387-3,Sofía Figueroa González,"Av. Rodrigo de Araya 9969, San Ramón",2025-06-15,ORD-0001,357713,2025-06-16
+9.062.498-K,Nicolás Castro Bravo,"Av. General Velásquez 7237, Puente Alto",2025-06-15,ORD-0002,313900,2025-06-16
+6.900.121-1,Maximiliano Castro Jara,"Av. Américo Vespucio 7787, Providencia",2025-06-15,ORD-0003,211446,2025-06-16
+5.155.373-6,Matías Torres Cortés,"Av. Pedro de Valdivia 3880, Santiago",2025-06-15,ORD-0004,232415,2025-06-16
+22.500.499-2,Martina López Núñez,"Av. Irarrázaval 6116, Pudahuel",2025-06-15,ORD-0005,187641,2025-06-16
+20.829.219-5,Martina Tapia Araya,"Av. Las Rejas 1020, Vitacura",2025-06-15,ORD-0006,30426,2025-06-16
+21.581.642-4,Sebastián Fuentes Ramírez,"Av. Cisterna 2671, Peñalolén",2025-06-15,ORD-0007,388070,2025-06-16
+17.113.865-8,José Carrasco Muñoz,"Av. Matta 6894, Independencia",2025-06-15,ORD-0008,453211,2025-06-16
+23.069.173-3,Sofía Tapia Reyes,"Av. Vicuña Mackenna 7800, Recoleta",2025-06-15,ORD-0009,358401,2025-06-16
+18.363.358-K,Daniela Vera Díaz,"Av. Las Rejas 616, Lo Prado",2025-06-15,ORD-0010,396755,2025-06-16
+23.040.460-2,Fernanda Díaz Vera,"Av. La Florida 2061, Quinta Normal",2025-06-15,ORD-0011,183579,2025-06-16
+20.058.178-0,Antonia Bravo Contreras,"Av. Ossa 8524, Conchalí",2025-06-15,ORD-0012,412805,2025-06-16
+8.748.499-0,Matías Díaz Valenzuela,"Av. Príncipe de Gales 4637, San Miguel",2025-06-15,ORD-0013,111913,2025-06-16
+5.364.449-8,Carlos Pérez Valenzuela,"Av. Rodrigo de Araya 1244, El Bosque",2025-06-15,ORD-0014,220630,2025-06-16
+12.479.721-1,Tomás López Martínez,"Av. Rodrigo de Araya 2447, San Joaquín",2025-06-15,ORD-0015,378726,2025-06-16
+6.703.191-0,Sofía Morales Rodríguez,"Av. Walker Martínez 7397, Peñalolén",2025-06-15,ORD-0016,117354,2025-06-16
+24.659.774-5,Gabriel Soto Sepúlveda,"Av. Vitacura 1750, Independencia",2025-06-15,ORD-0017,154249,2025-06-16
+21.881.135-5,Martina Vera Soto,"Av. Rodrigo de Araya 2752, Ñuñoa",2025-06-15,ORD-0018,265945,2025-06-16
+20.868.755-9,Benjamín Garrido Flores,"Av. Matta 2904, Pedro Aguirre Cerda",2025-06-15,ORD-0019,87657,2025-06-16
+7.037.348-5,Antonia Martínez Martínez,"Av. Américo Vespucio 8114, Estación Central",2025-06-15,ORD-0020,125328,2025-06-16
+18.732.349-6,Maximiliano Rodríguez Silva,"Av. Libertador Bernardo O'Higgins 7439, Maipú",2025-06-15,ORD-0021,465826,2025-06-16
+15.804.086-2,Alejandro Torres Sepúlveda,"Av. Irarrázaval 9206, Lo Espejo",2025-06-15,ORD-0022,83141,2025-06-16
+13.202.235-3,Juan Vargas Garrido,"Av. Lo Ovalle 2488, Recoleta",2025-06-15,ORD-0023,261625,2025-06-16
+9.747.641-0,Camila Muñoz Pérez,"Av. Concha y Toro 316, Huechuraba",2025-06-15,ORD-0024,181669,2025-06-16
+12.400.221-9,Rodrigo Núñez Núñez,"Av. El Bosque 8643, La Cisterna",2025-06-15,ORD-0025,167515,2025-06-16
+17.720.909-8,Isidora Pérez Muñoz,"Av. Apoquindo 5624, La Florida",2025-06-15,ORD-0026,177056,2025-06-16
+16.936.877-5,Carlos Valenzuela Silva,"Av. Macul 1745, La Cisterna",2025-06-15,ORD-0027,20658,2025-06-16
+8.289.680-K,Antonia Silva Soto,"Av. Vitacura 8633, Renca",2025-06-15,ORD-0028,50718,2025-06-16
+7.392.937-5,Rodrigo Hernández Rodríguez,"Av. Los Leones 7183, Lo Prado",2025-06-15,ORD-0029,125881,2025-06-16
+24.621.254-1,Juan González Muñoz,"Av. Larraín 8946, La Pintana",2025-06-15,ORD-0030,292711,2025-06-16
+21.693.984-3,Constanza Pérez Pérez,"Av. Cisterna 8344, Providencia",2025-06-15,ORD-0031,134336,2025-06-16
+10.313.446-5,Benjamín Garrido Flores,"Av. Cisterna 839, Recoleta",2025-06-15,ORD-0032,34016,2025-06-16
+14.865.469-7,Ignacio Díaz Sepúlveda,"Av. Providencia 3695, Providencia",2025-06-15,ORD-0033,166701,2025-06-16
+5.033.814-7,Antonia Cortés García,"Av. General Velásquez 8065, La Florida",2025-06-15,ORD-0034,44842,2025-06-16
+8.564.478-7,Andrés Vera Araya,"Av. Ossa 9646, Vitacura",2025-06-15,ORD-0035,409279,2025-06-16
+7.430.640-2,Fernanda Bravo González,"Av. José Miguel Carrera 8863, San Bernardo",2025-06-15,ORD-0036,300719,2025-06-16
+6.120.098-8,Francisca Díaz Sepúlveda,"Av. Dorsal 9690, La Florida",2025-06-15,ORD-0037,160780,2025-06-16
+6.401.391-8,Benjamín Jara Morales,"Av. Cisterna 4848, Cerro Navia",2025-06-15,ORD-0038,339362,2025-06-16
+14.560.242-7,Diego Flores Hernández,"Av. Kennedy 1647, La Florida",2025-06-15,ORD-0039,279799,2025-06-16
+9.429.981-4,Amanda Bravo Núñez,"Av. Recoleta 7216, Peñalolén",2025-06-15,ORD-0040,140388,2025-06-16
+5.268.019-K,Francisca Araya Muñoz,"Av. Recoleta 701, San Ramón",2025-06-15,ORD-0041,419338,2025-06-16
+20.488.535-5,María Araya Bravo,"Av. Bilbao 1987, La Reina",2025-06-15,ORD-0042,462771,2025-06-16
+14.119.485-6,Constanza Díaz Rojas,"Av. El Bosque 7524, La Florida",2025-06-15,ORD-0043,330693,2025-06-16
+13.997.806-8,Tomás Cortés Morales,"Av. Concha y Toro 6585, Recoleta",2025-06-15,ORD-0044,425756,2025-06-16
+12.058.829-1,Amanda Soto Soto,"Av. Providencia 2366, Lo Prado",2025-06-15,ORD-0045,90408,2025-06-16
+21.379.359-7,Camila Silva Araya,"Av. Irarrázaval 7025, Lo Espejo",2025-06-15,ORD-0046,54411,2025-06-16
+8.300.904-0,José Contreras Torres,"Av. El Bosque 5206, Lo Espejo",2025-06-15,ORD-0047,303050,2025-06-16
+14.624.463-9,Camila Cortés Martínez,"Av. Kennedy 9204, Pudahuel",2025-06-15,ORD-0048,41704,2025-06-16
+23.890.049-5,Martina Muñoz Valenzuela,"Av. Recoleta 2660, San Ramón",2025-06-15,ORD-0049,371092,2025-06-16
+24.709.380-1,Javiera Jara Tapia,"Av. Larraín 5822, Independencia",2025-06-15,ORD-0050,77513,2025-06-16

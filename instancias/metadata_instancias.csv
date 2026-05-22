@@ -1,0 +1,6 @@
+id,semilla,n_clientes,distribucion_espacial,rango_demanda_min,rango_demanda_max,distribucion_demanda,tipo_ventanas,n_clusters,pct_aleatorio,radio_km,capacidad_vehiculo,jornada_inicio,jornada_fin,tiempo_servicio,factor_saturacion_config,saturacion_real,demanda_total_kg,vehiculos_estimados,deposito_lat,deposito_lon,fecha_generacion
+10c_s42,42,10,mixta,10,200,uniforme,medianas,5,0.3,2.0,750,540,1140,15,0.85,0.82,1230.04,2,-33.4569,-70.6483,2026-04-11 13:28:24
+15c_s43,43,15,mixta,10,200,uniforme,medianas,5,0.3,2.0,750,540,1140,15,0.85,0.765,1721.29,3,-33.4569,-70.6483,2026-04-11 13:28:24
+25c_s44,44,25,mixta,10,200,uniforme,medianas,5,0.3,2.0,750,540,1140,15,0.85,0.914,2742.07,4,-33.4569,-70.6483,2026-04-11 13:28:24
+50c_s45,45,50,mixta,10,200,uniforme,medianas,5,0.3,2.0,750,540,1140,15,0.85,0.9084,5450.18,8,-33.4569,-70.6483,2026-04-11 13:28:24
+140c_s46,46,140,mixta,10,200,uniforme,medianas,5,0.3,2.0,750,540,1140,15,0.85,0.9532,14297.61,20,-33.4569,-70.6483,2026-04-11 13:28:24

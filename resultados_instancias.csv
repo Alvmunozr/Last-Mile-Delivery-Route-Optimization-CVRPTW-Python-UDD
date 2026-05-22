@@ -1,0 +1,9 @@
+instancia,n_clientes,metodo,estado,costo_total,km_totales,vehiculos_usados,tiempo_seg,clientes_con_atraso,gap_vs_exacto
+10c_s42,10,exacto,Optimal,146053.0,72.97,2,32.8,0,
+10c_s42,10,vns,Feasible,146053.0,72.97,2,0.2,0,0.0
+140c_s46,140,vns,Feasible,1419109.0,538.97,20,28.1,2,
+15c_s43,15,exacto,Feasible (time limit),222735.0,126.07,3,180.1,0,
+15c_s43,15,vns,Feasible,221345.0,119.75,3,0.4,0,-0.62
+25c_s44,25,exacto,Feasible (time limit),319601.0,204.82,4,300.2,2,
+25c_s44,25,vns,Feasible,295174.0,159.88,4,2.2,0,-7.64
+50c_s45,50,vns,Feasible,563503.0,197.6,8,5.0,1,

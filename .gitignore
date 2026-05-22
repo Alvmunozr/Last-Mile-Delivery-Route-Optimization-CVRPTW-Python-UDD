@@ -1,0 +1,33 @@
+# --- Entorno virtual de Python (NO subir, ~184 MB) ---
+venv/
+.venv/
+env/
+
+# --- Bytecode y cache de Python ---
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# --- Configuracion local de herramientas ---
+.claude/settings.local.json
+.idea/
+
+# --- Salidas generadas por el programa (se regeneran al ejecutar) ---
+mapas/*.html
+datos_ultima_milla/*.html
+datos_ultima_milla/cache_geocodificacion.csv
+reportes/
+
+# --- Resultados / exportaciones generadas (descomenta si NO quieres versionarlos) ---
+# power_bi/
+# resultados_instancias.csv
+# sensibilidad_resultados.csv
+
+# --- Archivos duplicados / temporales ---
+Copy of catalogo_productos.xlsx
+
+# --- Sistema operativo ---
+Thumbs.db
+desktop.ini
+.DS_Store

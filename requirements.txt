@@ -1,0 +1,12 @@
+# Dependencias del proyecto Capstone - Optimizacion de ruteo de ultima milla
+# Instalar con:  pip install -r requirements.txt
+
+pandas==3.0.1
+numpy==2.4.3
+pulp==3.3.0
+folium==0.20.0
+requests==2.32.5
+openpyxl==3.1.5
+geopy==2.4.1
+
+# Nota: tkinter viene incluido con Python (libreria estandar), no se instala via pip.

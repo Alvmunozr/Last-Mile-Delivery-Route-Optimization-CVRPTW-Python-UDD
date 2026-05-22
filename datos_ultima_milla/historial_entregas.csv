@@ -1,0 +1,3 @@
+numero_orden,rut,nombre_cliente,direccion,fecha_despacho_original,peso_kg,volumen_m3,monto_pedido,n_skus,n_unidades,excede_capacidad,fecha_ultimo_intento,intento_numero,motivo_fallo,estado
+ORD-CL-202612-000208,10772894-6,Cliente 10772894,Av. Pajaritos 1016 San Miguel Santiago De Chile,2026-12-03,609.031,4.894504,107390,17,105,True,2026-12-03,4,ausente,pendiente
+ORD-CL-202612-000011,18195149-6,Cliente 18195149,Av. Pajaritos 5435 Dpto 972 Ñuñoa Santiago Chile,2026-12-03,550.225,4.252727,140619,19,128,True,2026-12-03,4,ausente,pendiente

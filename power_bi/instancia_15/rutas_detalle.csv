@@ -1,0 +1,4 @@
+﻿instancia,vehiculo_id,n_pedidos,secuencia_clientes,carga_total_kg,capacidad_max_kg,ocupacion_pct,distancia_km,tiempo_total_min,costo_ruta,costo_fijo,costo_km,costo_penalizacion,n_violaciones_early,n_violaciones_late,penalizacion_early_total,penalizacion_late_total
+15c_s43,1,5,2;8;9;10;11,742.16,750.0,99.0,36.111,152.4,81250.0,65000.0,16250.0,0.0,3,0,0.0,0.0
+15c_s43,2,3,13;3;5,253.9,750.0,33.9,34.747,119.5,80636.0,65000.0,15636.0,0.0,2,0,0.0,0.0
+15c_s43,3,7,14;6;15;1;12;4;7,725.23,750.0,96.7,48.894,209.8,87002.0,65000.0,22002.0,0.0,2,0,0.0,0.0

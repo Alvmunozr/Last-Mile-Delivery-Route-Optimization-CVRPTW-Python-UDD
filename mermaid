@@ -1,0 +1,54 @@
+```mermaid
+flowchart TD
+    subgraph ENTRADA["ENTRADA DE DATOS"]
+        A1[CSV Ventas]
+        A2[Excel Detalle]
+        A3[Catalogo Productos]
+    end
+
+    subgraph PROCESAMIENTO["PROCESAMIENTO DE DATOS"]
+        B[m1_ingesta.py\nLectura, limpieza,\nvalidacion y consolidacion]
+        C[m2_geo.py\nGeocodificacion de direcciones\ny construccion de matrices\nde distancia y tiempo]
+        D[m3_prioridad.py\nAsignacion de prioridad\npor pedido y generacion\nde ventanas de tiempo]
+    end
+
+    subgraph OPTIMIZACION["MOTOR DE OPTIMIZACION"]
+        E{Seleccion de\nmetodo}
+        F[m4_3_soft.py\nSolver Exacto\nMIP via PuLP/CBC\nViable hasta 25 clientes]
+        G[m4_4_vns.py\nMetaheuristica VNS\nVecino mas cercano\n2-opt, Or-opt, Swap\nEscala operacional completa]
+    end
+
+    subgraph RESULTADOS["ESTRUCTURA DE SALIDA"]
+        H[ResultadoSoft\nRutas, costo total,\nkilometros, vehiculos,\natrasos, tiempo]
+    end
+
+    subgraph SALIDAS["SALIDAS Y VISUALIZACION"]
+        I[m6_mapa.py\nMapa HTML interactivo\nRutas sobre Santiago\nHaversine o OSRM]
+        J[Reportes\nExcel y CSV\npara Power BI]
+        K[KPIs\nCosto total, km, vehiculos,\nocupacion, densidad,\ncosto por pedido]
+        L[analisis_sensibilidad.py\nVariacion parametrica\nImpacto en funcion objetivo]
+    end
+
+    subgraph INTERFAZ["INTERFAZ DE USUARIO"]
+        M[GUI.py\nCarga de datos,\nconfiguracion de parametros,\nejecucion y visualizacion]
+    end
+
+    A1 --> B
+    A2 --> B
+    A3 --> B
+    B --> C
+    C --> D
+    D --> E
+    E -->|Instancias pequenas\nhasta 25 clientes| F
+    E -->|Instancias medianas\ny grandes| G
+    F --> H
+    G --> H
+    H --> I
+    H --> J
+    H --> K
+    H --> L
+    M -->|Configura y ejecuta| B
+    M -->|Muestra resultados| H
+    M -->|Abre mapas| I
+    M -->|Exporta| J
+```

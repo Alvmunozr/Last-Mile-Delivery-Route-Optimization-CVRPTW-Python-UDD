@@ -1,0 +1,11 @@
+rut,nombre_cliente,direccion,fecha_pedido,numero_orden,monto_pedido,fecha_despacho
+14.431.342-7,José Vera Núñez,"Av. Las Rejas 7859, Lo Barnechea",2025-06-15,ORD-0001,130801,2025-06-16
+10.542.432-8,Constanza Díaz Núñez,"Av. Ossa 4150, Estación Central",2025-06-15,ORD-0002,161233,2025-06-16
+16.112.939-5,Rodrigo Morales Jara,"Av. Walker Martínez 8157, Macul",2025-06-15,ORD-0003,346595,2025-06-16
+15.112.125-6,María Rodríguez Hernández,"Av. Grecia 3409, Santiago",2025-06-15,ORD-0004,320687,2025-06-16
+5.745.246-1,Emilia Silva Sepúlveda,"Av. Irarrázaval 991, Pedro Aguirre Cerda",2025-06-15,ORD-0005,309490,2025-06-16
+9.909.623-1,Matías Vargas Cortés,"Av. Colón 6997, Quinta Normal",2025-06-15,ORD-0006,190479,2025-06-16
+13.792.271-7,María Silva Tapia,"Av. Colón 1696, San Ramón",2025-06-15,ORD-0007,480451,2025-06-16
+18.088.577-5,Juan Cortés Sepúlveda,"Av. Las Rejas 9385, Maipú",2025-06-15,ORD-0008,57510,2025-06-16
+22.101.600-6,Bárbara Sepúlveda Hernández,"Av. Pajaritos 6992, Recoleta",2025-06-15,ORD-0009,181156,2025-06-16
+6.583.948-8,Martina Pérez Reyes,"Av. Américo Vespucio 1745, La Cisterna",2025-06-15,ORD-0010,72232,2025-06-16
